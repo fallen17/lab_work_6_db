@@ -1,0 +1,4 @@
+vuln_app
+*.o
+target/
+.env
